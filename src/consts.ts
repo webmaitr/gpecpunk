@@ -2,9 +2,9 @@
 // export const site_slogan = 'Le slogan du site';
 
 export const site = 
-  {title: 'NomDuSite',
-    url: 'https://NomDuSite',
-    slogan: 'Le slogan du site',
+  {title: 'GPEC Punk',
+    url: 'https://gpecpunk.fr',
+    slogan: "Compétences atypiques pour avenirs incertains",
     editeur: 'The trou de ver',
     formeJuridique: 'Société par actions simplifiée unipersonnelle',
     juridic : 'SASU',

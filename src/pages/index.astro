@@ -1,12 +1,34 @@
 ---
 
 import BaseLayout from '../layouts/BaseLayout.astro';
-
+import LearningByDoing from '../components/LearningByDoing.astro';
 
 ---
 
-<BaseLayout title="Accueil">
-	<h1>Mon grand titre test</h1>
-	<h2>Titre secondaire test</h2>
-	<p>paragraphe test</p>
+<BaseLayout title="Accueil" description="pade d'accueil du dispositif d'accompagnement pédagogique GPEC Punk">
+	<LearningByDoing />
+	<h1>Le dispositif d'accompagnement GPEC Punk</h1>
+
+	<p>L'écosystème Agropunk (aussi appelé "Grand Mycélium") crée un environnement particulièrement favorable à l'apprentissage.</p>
+	<p>On en profite donc pour y intégrer des dispositifs d'accompagnement pour celles et ceux qui ont toujours connus ou qui connaissent aujourd'hui des difficultés à étudier et à apprendre. Notez bien qu'Agropunk et ses partenaires ne sont pas - à ce jour - des organismes de formation. Il s'agit donc d'accompagnements dans l'acquisition de compétences, et non de formations diplômantes et/ou reconnues.</p>
+	<p>Ceci étant dit, les formations reconnues servent assez peu nos ambitions pour un futur meilleur et moins inégalitaire.</p>
+
+	<h2>Financement participatif</h2>
+	<p>Si par bonheur vous avez envie de nous soutenir dans la construction de ce vaste programme, vous pouvez contribuer à notre collecte :</p>
+<iframe height="300px" width="310px" src="https://fr.ulule.com/ureic/widget.html" ></iframe>
+	
 </BaseLayout>
+
+<style>
+	@layer page {
+		.learningbydoingagile {
+			background-color: var(--color-bg-surface);
+			padding: var(--space-sm);
+			margin: var(--space-lg) auto;
+			h2 {
+				font-size : 1rem;
+				margin: 0;
+			}
+		}
+	}
+	</style>

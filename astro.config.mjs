@@ -27,4 +27,5 @@ export default defineConfig({
 			},
 		},
 	],
+	site: 'https://gpecpunk.fr',
 });
